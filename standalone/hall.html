@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>龙川 · 胡氏宗祠</title>
+<style>
+:root{font-family:"Microsoft YaHei","PingFang SC",sans-serif;color:#302e29;background:#e9e6dc;font-size:14px}
+*{box-sizing:border-box}body{margin:0;height:100vh;overflow:hidden}button,input{font:inherit}[hidden]{display:none!important}
+button{cursor:pointer;color:inherit;border:1px solid #d5cdbb;background:#f7f4ed;border-radius:5px;transition:background .15s}button:hover{background:#e9e2d3}button.active{background:#3f5146;color:#fff;border-color:#3f5146}button:focus-visible,input:focus-visible{outline:2px solid #a78d59;outline-offset:2px}
+#scene{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+header{position:absolute;left:0;right:0;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;height:78px;padding:0 26px;background:#f4f1e8e9;border-bottom:1px solid #c8bfae}
+.brand{display:flex;align-items:center;gap:12px}.seal{display:grid;place-items:center;width:40px;height:40px;color:#f8f1e5;background:#614b3c;border-radius:3px;font-family:SimSun,serif;font-size:26px}.title{font-family:SimSun,"Songti SC",serif;font-size:25px;font-weight:bold;letter-spacing:3px}.subtitle{margin-top:6px;color:#786f60;font-size:12px;letter-spacing:1px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}.actions button{padding:9px 13px;font-size:13px}
+.panel{position:absolute;top:96px;width:208px;padding:18px;background:#f4f1e9ef;border:1px solid #c8bfae;border-radius:8px;box-shadow:0 6px 24px #302e2914}
+.left{left:22px}.right{right:22px;width:245px;max-height:calc(100vh - 165px);overflow:auto}.panel h2{font:600 14px "Microsoft YaHei",sans-serif;letter-spacing:1px;margin:0 0 14px;color:#55483a}
+#views{display:grid;gap:7px}#views button{text-align:left;min-height:49px;padding:9px 12px;font-weight:600}#views small{display:block;font-size:11px;font-weight:400;margin-top:4px;opacity:.72}
+#layers{display:grid;grid-template-columns:1fr 1fr;gap:14px 4px;padding:2px 0 17px;border-bottom:1px solid #d5cdbb}#layers label{display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer}input[type=checkbox]{accent-color:#405247;width:15px;height:15px;margin:0}
+.tools{display:grid;gap:7px;margin-top:16px}.tools button{padding:10px;text-align:left}.control-row{display:flex;gap:7px}.control-row button{flex:1;text-align:center}#section-panel{margin-top:5px;padding:12px 0;font-size:12px}#section-slider{width:100%;accent-color:#405247}.section-heading{display:flex;justify-content:space-between}
+.settings{border-top:1px solid #d5cdbb;margin-top:16px;padding-top:13px}.settings summary{font-size:14px;cursor:pointer;font-weight:600;color:#55483a;list-style:none;display:flex;justify-content:space-between}.settings summary::after{content:'+'}.settings[open] summary::after{content:'−'}.settings label{display:grid;gap:5px;font-size:12px;margin-top:12px}.settings input,.settings select{min-width:0;width:100%;padding:5px;background:#f7f4ed;border:1px solid #d5cdbb;border-radius:4px;color:inherit;font:inherit}.settings input[type=range]{padding:0;accent-color:#405247}.settings small{display:block;font-size:11px;color:#786f60;margin-top:7px}.settings button{padding:8px;font-size:12px}.settings .control-row{margin-top:9px}.settings .wide{width:100%;margin-top:8px}
+.info{position:absolute;left:22px;bottom:26px;max-width:450px;padding:10px 15px;color:#4f493e;background:#f4f1e8ed;border:1px solid #c8bfae;border-radius:6px}#selection{word-break:break-all;font-size:12px}.info strong{display:block;font-size:11px;margin-bottom:4px;color:#8e7957}
+footer{position:absolute;bottom:26px;right:22px;text-align:right;color:#625748;font-size:12px;line-height:1.6}.status{font-weight:600;color:#3f5146}
+#loading{position:fixed;z-index:4;inset:78px 0 0;display:grid;place-items:center;background:#e9e6dc;color:#55483a;font-size:19px}
+@media(max-width:800px){header{height:70px;padding:0 12px}.title{font-size:18px}.seal{display:none}.subtitle{font-size:10px}.actions{gap:4px}.actions button{padding:8px;font-size:12px}.panel{top:82px;padding:10px;width:145px}.left{left:8px}.right{right:8px}.panel h2{font-size:12px}#views button{min-height:40px;padding:6px;font-size:12px}#views small{font-size:10px}#layers{grid-template-columns:1fr}.tools button{font-size:12px;padding:7px}footer{right:8px;bottom:8px;max-width:175px}.info{left:8px;bottom:8px;max-width:48vw}}
+@media(max-height:720px){.panel{max-height:calc(100vh - 160px);overflow:auto}}
+</style>
+</head>
+<body>
+<canvas id="scene" aria-label="胡氏宗祠三维模型"></canvas>
+<header>
+  <div class="brand"><div class="seal" aria-hidden="true">胡</div><div><div class="title">龙川 · 胡氏宗祠</div><div class="subtitle">安徽绩溪｜离线三维交互</div></div></div>
+  <div class="actions"><button id="reset">复位</button><button id="screenshot">截图</button><button id="fullscreen">全屏</button></div>
+</header>
+<aside class="panel left"><h2>空间导航</h2><nav id="views" aria-label="宗祠空间"></nav></aside>
+<aside class="panel right"><h2>建筑图层</h2><div id="layers"></div><div class="tools">
+  <button id="walk">第一人称</button><button id="top">俯视平面</button>
+  <div class="control-row"><button id="grey">灰模</button><button id="section">剖切</button></div>
+  <div id="section-panel" hidden><div class="section-heading"><span>东西向剖切</span><span id="section-value">1.2 m</span></div><input aria-label="剖切位置" id="section-slider" type="range" min="-16" max="16" step="0.2" value="1.2"></div>
+</div>
+<details class="settings" id="weather-panel">
+ <summary>天气与采光</summary>
+ <label>天气<select id="weather" aria-label="天气"></select></label>
+ <label>北京时间日期<input type="date" id="date" value="2026-09-15"></label>
+ <label>时刻<input type="time" id="time" value="10:00"></label>
+ <small id="solar">太阳位置计算中</small>
+ <label>渲染<select id="quality"><option value="low" selected>流畅（推荐）</option><option value="realtime">实时 · 近景精细</option><option value="high">高画质</option><option value="film">电影预览</option></select></label>
+ <small>流畅档简化网格；实时档停稳近看时恢复精细模型。</small>
+ <label>冷暖 <span id="grade-value">0</span><input type="range" id="grade" min="-1" max="1" step=".05" value="0"></label>
+</details>
+<details class="settings" id="cinema-panel">
+ <summary>电影摄影与运镜</summary>
+ <label>等效焦距 <span id="focal-value">27 mm</span><input type="range" id="focal" min="24" max="200" step="1" value="27"></label>
+ <label>曝光 <span id="ev-value">0 EV</span><input type="range" id="ev" min="-3" max="3" step=".1" value="0"></label>
+ <label>摄影机高度偏移（米）<input type="number" id="camera-height" min="-2" max="150" step=".1" value="0"></label>
+ <label>对焦距离（米，0 关闭）<input type="number" id="focus" min="0" max="300" step=".1" value="0"></label>
+ <label>景深强度<input type="range" id="aperture" min=".00005" max=".001" step=".00005" value=".00018"></label>
+ <label>画幅<select id="aspect"><option value="0">随窗口</option><option value="1.77777778">16:9</option><option value="2.39">2.39:1</option><option value="1.33333333">4:3</option><option value="1">1:1</option></select></label>
+ <label>预设镜头<select id="track"></select></label>
+ <div class="control-row"><button id="fixed-track">固定机位</button><button id="play-track">播放运镜</button></div>
+ <label id="track-position" hidden>时间 <span id="track-time">0.0s</span><input type="range" id="track-progress" min="0" max="54" step=".05" value="0"></label>
+ <div class="control-row"><button id="pause-track" disabled>暂停</button><button id="stop-track" disabled>结束</button></div>
+ <label>关键帧间隔（秒）<input type="number" id="keyframe-interval" min="1" max="60" value="6"></label>
+ <div class="control-row"><button id="capture-keyframe">记录 (0)</button><button id="clear-keyframes">清空</button></div>
+ <button class="wide" id="play-custom" disabled>播放自定义轨迹</button>
+ <button class="wide" id="export-track">导出关键帧 JSON</button>
+</details>
+</aside>
+<div class="info"><strong>构件信息</strong><div id="selection">点击构件查看编号与所属空间</div></div>
+<footer><div id="hint">左键旋转 · 右键平移 · 滚轮缩放 · 点击选取</div><div><span id="status" class="status">正在初始化</span> · 研究模型 / 非测绘</div></footer>
+<div id="loading" role="status">正在装载宗祠模型，请稍候…</div>
+<!-- MODEL_DATA -->
+<!-- VIEWER_SCRIPT -->
+</body>
+</html>

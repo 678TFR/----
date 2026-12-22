@@ -1,0 +1,434 @@
+[
+  {
+    "id": "street",
+    "name": "石板街道接近正门",
+    "weather": "clear",
+    "walk": true,
+    "keys": [
+      {
+        "time": 0,
+        "position": [
+          0,
+          1.75,
+          9
+        ],
+        "target": [
+          0,
+          4,
+          0
+        ],
+        "focalLength": 28
+      },
+      {
+        "time": 8,
+        "position": [
+          0,
+          2,
+          3.2
+        ],
+        "target": [
+          0,
+          4,
+          0
+        ],
+        "focalLength": 28
+      }
+    ]
+  },
+  {
+    "id": "lion",
+    "name": "低角度石狮与门楼",
+    "weather": "clear",
+    "walk": false,
+    "keys": [
+      {
+        "time": 0,
+        "position": [
+          0.6,
+          1.8,
+          -4.4
+        ],
+        "target": [
+          3.2,
+          2.7,
+          -1.68
+        ],
+        "focalLength": 24
+      },
+      {
+        "time": 6,
+        "position": [
+          1.6,
+          1.8,
+          -3.3
+        ],
+        "target": [
+          3.2,
+          2.7,
+          -1.68
+        ],
+        "focalLength": 35
+      }
+    ]
+  },
+  {
+    "id": "entrance",
+    "name": "由入口进入宗祠",
+    "weather": "clear",
+    "walk": true,
+    "keys": [
+      {
+        "time": 0,
+        "position": [
+          0,
+          2,
+          5
+        ],
+        "target": [
+          0,
+          3,
+          -6
+        ],
+        "focalLength": 28
+      },
+      {
+        "time": 12,
+        "position": [
+          0,
+          2.6,
+          -7
+        ],
+        "target": [
+          0,
+          3,
+          -15
+        ],
+        "focalLength": 28
+      }
+    ]
+  },
+  {
+    "id": "court",
+    "name": "穿过门厅进入天井",
+    "weather": "clear",
+    "walk": true,
+    "keys": [
+      {
+        "time": 0,
+        "position": [
+          0,
+          2.6,
+          -5
+        ],
+        "target": [
+          0,
+          3,
+          -22
+        ],
+        "focalLength": 28
+      },
+      {
+        "time": 12,
+        "position": [
+          0,
+          2.7,
+          -16
+        ],
+        "target": [
+          0,
+          4,
+          -24
+        ],
+        "focalLength": 28
+      }
+    ]
+  },
+  {
+    "id": "light",
+    "name": "仰视天井自然光",
+    "weather": "clearing",
+    "walk": true,
+    "keys": [
+      {
+        "time": 0,
+        "position": [
+          0,
+          2.6,
+          -13
+        ],
+        "target": [
+          0,
+          5.8,
+          -24
+        ],
+        "focalLength": 24
+      },
+      {
+        "time": 8,
+        "position": [
+          0,
+          2.6,
+          -13
+        ],
+        "target": [
+          0,
+          9.0,
+          -23
+        ],
+        "focalLength": 24
+      }
+    ]
+  },
+  {
+    "id": "carving",
+    "name": "雕花木窗特写",
+    "weather": "overcast",
+    "walk": false,
+    "keys": [
+      {
+        "time": 0,
+        "position": [
+          7.05,
+          2.5,
+          -25.4
+        ],
+        "target": [
+          8.68,
+          2.4,
+          -25.1
+        ],
+        "focalLength": 48
+      },
+      {
+        "time": 6,
+        "position": [
+          7.5,
+          2.5,
+          -25.4
+        ],
+        "target": [
+          8.68,
+          2.4,
+          -25.1
+        ],
+        "focalLength": 65
+      }
+    ]
+  },
+  {
+    "id": "corridor",
+    "name": "沿木构廊道移动",
+    "weather": "clear",
+    "walk": true,
+    "keys": [
+      {
+        "time": 0,
+        "position": [
+          -8,
+          2.73,
+          -9.1
+        ],
+        "target": [
+          -8,
+          3,
+          -19
+        ],
+        "focalLength": 24
+      },
+      {
+        "time": 10,
+        "position": [
+          -8,
+          2.73,
+          -20
+        ],
+        "target": [
+          -8,
+          3,
+          -24
+        ],
+        "focalLength": 24
+      }
+    ]
+  },
+  {
+    "id": "aerial",
+    "name": "高空俯瞰宗祠与民居",
+    "weather": "clear",
+    "walk": false,
+    "keys": [
+      {
+        "time": 0,
+        "position": [
+          45,
+          38,
+          45
+        ],
+        "target": [
+          0,
+          2,
+          -24
+        ],
+        "focalLength": 32
+      },
+      {
+        "time": 12,
+        "position": [
+          80,
+          80,
+          50
+        ],
+        "target": [
+          0,
+          2,
+          -24
+        ],
+        "focalLength": 32
+      }
+    ]
+  },
+  {
+    "id": "rain",
+    "name": "阴雨沿檐与石板路",
+    "weather": "rain",
+    "walk": true,
+    "keys": [
+      {
+        "time": 0,
+        "position": [
+          -14,
+          1.8,
+          6
+        ],
+        "target": [
+          0,
+          2,
+          6
+        ],
+        "focalLength": 28
+      },
+      {
+        "time": 12,
+        "position": [
+          12,
+          1.8,
+          6
+        ],
+        "target": [
+          22,
+          2,
+          6
+        ],
+        "focalLength": 28
+      }
+    ]
+  },
+  {
+    "id": "hall",
+    "name": "享堂内部",
+    "weather": "clear",
+    "walk": true,
+    "keys": [
+      {
+        "time": 0,
+        "position": [
+          0,
+          3.2,
+          -24.5
+        ],
+        "target": [
+          0,
+          4,
+          -37
+        ],
+        "focalLength": 24
+      },
+      {
+        "time": 8,
+        "position": [
+          0,
+          3.2,
+          -32
+        ],
+        "target": [
+          0,
+          5,
+          -39
+        ],
+        "focalLength": 24
+      }
+    ]
+  },
+  {
+    "id": "dusk",
+    "name": "黄昏门楼",
+    "weather": "dusk",
+    "walk": false,
+    "keys": [
+      {
+        "time": 0,
+        "position": [
+          0,
+          7.3,
+          30
+        ],
+        "target": [
+          0,
+          4.7,
+          -1
+        ],
+        "focalLength": 35
+      },
+      {
+        "time": 8,
+        "position": [
+          7,
+          6,
+          27
+        ],
+        "target": [
+          0,
+          4.7,
+          -1
+        ],
+        "focalLength": 35
+      }
+    ]
+  },
+  {
+    "id": "village",
+    "name": "龙川村落",
+    "weather": "clear",
+    "walk": false,
+    "keys": [
+      {
+        "time": 0,
+        "position": [
+          117,
+          207,
+          132
+        ],
+        "target": [
+          -43,
+          0,
+          -21
+        ],
+        "focalLength": 35
+      },
+      {
+        "time": 15,
+        "position": [
+          90,
+          130,
+          100
+        ],
+        "target": [
+          -30,
+          0,
+          -21
+        ],
+        "focalLength": 35
+      }
+    ]
+  }
+]

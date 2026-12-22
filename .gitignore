@@ -1,0 +1,32 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+.DS_Store
+Thumbs.db
+
+# Local Blender source and generated archives are not needed by the web build.
+blender/**/*.blend
+blender/**/*.blend1
+blender/**/__pycache__/
+blender/environment/
+assets/models/longchuan-detail-v0.5.glb
+assets/models/longchuan-detail-v0.6.glb
+data/geospatial/*.hgt.gz
+data/geospatial/*.osm
+
+# Keep review notes, but exclude bulky render exports and captures.
+reports/**/*.png
+reports/**/*.jpg
+reports/**/*.jpeg
+reports/**/*.mp4
+reports/**/*.blend
+reports/**/*.zip
+reports/**/*.glb
+versions/**/*.zip
+versions/**/*.blend
+versions/**/*.glb
+versions/**/*.html
+
+# Rebuilt by the GitHub Pages workflow; exceeds GitHub's normal file limit.
+宗祠独立交互平台/打开胡氏宗祠.html

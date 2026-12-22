@@ -1,0 +1,15 @@
+{
+  "plaster":{"texture":"plaster","color":"#d7d1c4","reference":0.81,"meters":2.1,"colorDetail":0.42,"normal":0.34,"height":0.0015,"roughness":0.91,"ao":0.24},
+  "wood":{"texture":"wood","color":"#695747","reference":0.105,"meters":0.62,"colorDetail":0.42,"normal":0.36,"height":0.0008,"roughness":0.78,"ao":0.36},
+  "woodLight":{"texture":"wood","color":"#826f59","reference":0.18,"meters":0.62,"colorDetail":0.42,"normal":0.36,"height":0.0008,"roughness":0.76,"ao":0.36},
+  "carving":{"texture":"wood","color":"#755f4d","reference":0.14,"meters":0.50,"colorDetail":0.40,"normal":0.35,"height":0.0008,"roughness":0.78,"ao":0.40},
+  "tile":{"texture":"tile","color":"#4e5456","reference":0.12,"meters":2.10,"colorDetail":0.46,"normal":0.36,"height":0.0012,"roughness":0.88,"ao":0.30},
+  "stone":{"texture":"stone","color":"#96958d","reference":0.44,"meters":1.10,"colorDetail":0.43,"normal":0.48,"height":0.0020,"roughness":0.85,"ao":0.31},
+  "lion":{"texture":"stone","color":"#747d79","reference":0.35,"meters":0.76,"colorDetail":0.42,"normal":0.46,"height":0.0015,"roughness":0.86,"ao":0.35},
+  "paving":{"texture":"paving","color":"#7a7e78","reference":0.38,"meters":1.35,"colorDetail":0.55,"normal":0.52,"height":0.0030,"roughness":0.78,"ao":0.38},
+  "brick":{"texture":"brick","color":"#8b8a80","reference":0.31,"meters":1.15,"colorDetail":0.35,"normal":0.37,"height":0.0015,"roughness":0.88,"ao":0.32},
+  "soil":{"texture":"soil","color":"#8e8063","reference":0.25,"meters":2.7,"colorDetail":0.38,"normal":0.34,"height":0.0030,"roughness":0.95,"ao":0.22},
+  "fabric":{"texture":"plaster","color":"#aaa59b","reference":0.40,"meters":2.0,"colorDetail":0.30,"normal":0.24,"height":0.001,"roughness":0.88,"ao":0.23}
+}
+
+

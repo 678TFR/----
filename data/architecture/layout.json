@@ -1,0 +1,38 @@
+{
+  "project": "龙川·宗祠纪",
+  "stage": 1,
+  "status": "research_layout_not_survey",
+  "units": "m",
+  "axes": {"x": "east", "y": "north", "z": "up", "origin": "central axis at the entrance, provisional local origin"},
+  "evidence": {"A": "documented, not independently surveyed", "B": "image or spatial inference", "U": "unknown or conflicting"},
+  "orientation": {"value": "south-facing", "azimuth_deg": null, "evidence": "A", "sources": ["S01", "S02"]},
+  "gross_floor_area_m2": {"value": 1564, "evidence": "A", "sources": ["S01", "S02"]},
+  "site_area_m2": {"value": null, "alternatives": [1729, 1271, 1700], "evidence": "U", "sources": ["S02", "S03", "S04"]},
+  "footprint_polygon": null,
+  "spaces": [
+    {"id":"M01","name":"门楼/仪门","sequence":1,"width_m":22,"depth_m":null,"height_m":10.5,"height_alternative_m":9,"storeys":null,"roof":"重檐歇山","evidence":"A","sources":["S01","S03","S16"]},
+    {"id":"M02","name":"前天井","sequence":2,"width_m":13,"depth_m":14,"height_m":null,"roof":"open","evidence":"A","sources":["S03","S04"]},
+    {"id":"M03","name":"享堂/正厅","sequence":3,"width_m":22,"depth_m":17,"height_m":null,"storeys":null,"evidence":"A","sources":["S01","S03"]},
+    {"id":"M04","name":"后天井","sequence":4,"width_m":null,"depth_m":null,"roof":"open","evidence":"A","sources":["S03","S04"]},
+    {"id":"M05","name":"寝楼","sequence":5,"width_m":null,"depth_m":null,"height_m":null,"storeys":2,"attic":true,"room_count":null,"evidence":"A","sources":["S01","S02"]},
+    {"id":"M06","name":"特祭祠","position":"east side supported by secondary reports; exact boundary and identity of secondary shrine unverified","width_m":null,"depth_m":null,"room_count":null,"evidence":"B","sources":["S01","S14","S25","S26"]},
+    {"id":"E01","name":"东廊庑","evidence":"A","sources":["S03"]},
+    {"id":"W01","name":"西廊庑","evidence":"A","sources":["S03"]},
+    {"id":"E02","name":"东厢房","room_count":null,"evidence":"A","sources":["S01"]},
+    {"id":"W02","name":"西厢房","room_count":null,"evidence":"A","sources":["S01"]}
+  ],
+  "axis_sequence": ["M01", "M02", "M03", "M04", "M05"],
+  "connections": [
+    {"from":"M01","to":"M02","evidence":"A"},{"from":"M02","to":"M03","evidence":"A"},{"from":"M03","to":"M04","evidence":"B","door_position":null},{"from":"M04","to":"M05","evidence":"A"},
+    {"from":"M02","to":"E01","evidence":"A"},{"from":"M02","to":"W01","evidence":"A"},{"from":"M03","to":"E02","evidence":"B","door_position":null},{"from":"M03","to":"W02","evidence":"B","door_position":null}
+  ],
+  "visual_observations": [
+    {"space":"M01","feature":"门楼南面中央门神双扇、台阶、石鼓及成排石柱","evidence":"B","sources":["W06","W12","U01","U02"],"date":"2021-09-27"},
+    {"space":"M02","feature":"露天天井、石铺中央轴道、两侧有檐廊、东侧单个可见树池、向享堂抬高的中央踏步","evidence":"B","sources":["W07","W08","W10"],"date":"2021-09-27","exact_dimensions":null},
+    {"space":"M03","feature":"朝前天井开敞的高台与木构正厅立面","evidence":"B","sources":["W07","W10"],"date":"2021-09-27"},
+    {"space":"W01","feature":"连廊石柱、圆弧木梁、白墙与成排木雕窗板，朝西推断","evidence":"B","sources":["W10"],"date":"2021-09-27"},
+    {"space":null,"feature":"屋架木梁、椽条、雕刻梁托与金属加固箍","evidence":"B","sources":["W09","C02"],"exact_hall":null}
+  ],
+  "survey_archive_leads":["S21","S22","S23"],
+  "no_confirmed_survey_geometry": true
+}
